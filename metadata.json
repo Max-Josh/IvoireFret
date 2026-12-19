@@ -1,0 +1,6 @@
+{
+  "name": "IvoireFret",
+  "description": "Plateforme complète de gestion d'expéditions, suivi individuel de colis, entrepôts à emplacements hiérarchiques, tarification fixe, partenaires transporteurs et preuve de livraison OTP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
